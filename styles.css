@@ -1,0 +1,60 @@
+body{
+    background-color: rgb(177, 209, 236);
+}
+
+.container{
+    background-color: rgb(155, 192, 180);
+    width: 470px;
+    height: 550px;
+    margin-left: 310px;
+    padding: 10px;
+    border-radius: 50px;
+    border: 3px snow;
+    box-shadow: 0 0 20px rgb(90, 224, 241), 0 0 40px rgb(110, 195, 252);
+}
+
+h1{
+    margin-left: 50px;
+}
+
+.input{
+    background-color: rgb(201, 218, 218);
+    width: 360px;
+    margin-left: 40px;
+    padding: 30px;
+    font-size: x-large;
+    border-radius: 50px;
+    border: 3px snow;
+    box-shadow: 0 0 20px rgb(90, 224, 241), 0 0 40px rgb(110, 195, 252);
+}
+
+.bar{
+    background-color: rgb(138, 148, 158);
+    transition: 1.0s;
+    width: 100%;
+    padding: 10px;
+    border-radius: 50px;
+    border: 2px snow;
+    box-shadow: 0 0 20px rgb(90, 224, 241), 0 0 40px rgb(110, 195, 252);
+}
+
+.p{
+    font-style: oblique;
+    font-size: larger;
+    margin-left: 150px;
+}
+
+button{
+    font-size: x-large;
+    padding: 10px;
+    margin-left: 140px;
+    width: 200px;
+    border-radius: 50px;
+    border: 3px snow;
+    box-shadow: 0 0 20px rgb(60, 243, 130), 0 0 40px rgb(23, 245, 90);
+}
+
+button:hover{
+    background-color: rgb(137, 243, 243);
+    transition: 1.5s;
+}
